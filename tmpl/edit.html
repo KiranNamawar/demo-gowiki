@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{{.Title}}</title>
+</head>
+<body>
+    <h1>{{.Title}}</h1>
+
+    <form action="/save/{{.Title}}" method="post">
+        <textarea name="body" rows="20" cols="80">{{printf "%s" .Body}}</textarea>
+        <br />
+        <button>Save</button>
+    </form>
+</body>
+</html>
